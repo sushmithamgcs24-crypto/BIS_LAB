@@ -61,7 +61,7 @@ Bio-Inspired-Systems/
 Ensure that Python 3.x is installed in your environment. Clone the repository and navigate to the respective weekly folder to execute any algorithm directly through the command-line interface.
 
 ```bash
-git clone <https://github.com/sushmithamgcs24-crypto/BIS_LAB/new/master?filename=README.mdhttps://github.com/sushmithamgcs24-crypto/BIS_LAB>
+git clone <https://github.com/sushmithamgcs24-crypto/BIS_LAB>
 cd Bio-Inspired-Systems
 python week1/1WN24CS295_Week1_GeneticAlgorithm.py
 ```
